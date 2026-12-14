@@ -27,10 +27,10 @@ print(product)
 absolute=np.abs(array1)
 
 #Rounding Function
-# #snp.round(x, decimals) ➔ নির্দিষ্ট দশমিক ঘর পর্যন্ত রাউন্ড করা
-#np.floor(x) ➔ নিচের দিকে পূর্ণসংখ্যায় নামানো
-#np.ceil(x) ➔ উপরের দিকে পূর্ণসংখ্যায় তোলা
-#np.trunc(x) ➔ দশমিক অংশ বাদ দেওয়া
+# #snp.round(x, decimals) = নির্দিষ্ট দশমিক ঘর পর্যন্ত রাউন্ড করা
+#np.floor(x) = নিচের দিকে পূর্ণসংখ্যায় নামানো
+#np.ceil(x) = উপরের দিকে পূর্ণসংখ্যায় তোলা
+#np.trunc(x) = দশমিক অংশ বাদ দেওয়া
 rounding=np.round(array1,3)
 flooring=np.floor(array2)
 ceiling=np.ceil(array1)
