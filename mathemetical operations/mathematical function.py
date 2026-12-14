@@ -57,6 +57,6 @@ print(np.sum(array, axis=2))
 max_number = np.argmax(array)
 min_number = np.argmin(array)
 
-#argsort()
+# argsort()
 
 print(np.argsort(array, axis=2))

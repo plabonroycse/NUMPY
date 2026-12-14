@@ -5,8 +5,7 @@ arr = np.array([1, 2, 3])
 print("Scalar broadcasting:", arr + 10)
 
 # 2. 1D to 2D broadcasting (row)
-matrix = np.array([[1, 2, 3],
-                   [4, 5, 6]])
+matrix = np.array([[1, 2, 3], [4, 5, 6]])
 row = np.array([10, 20, 30])
 print("Row broadcasting:\n", matrix + row)
 
