@@ -56,3 +56,7 @@ print(np.sum(array, axis=2))
 # argmax() and argmax() to identify the position of the max and the min element
 max_number = np.argmax(array)
 min_number = np.argmin(array)
+
+#argsort()
+
+print(np.argsort(array, axis=2))
