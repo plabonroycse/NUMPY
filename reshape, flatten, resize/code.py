@@ -10,3 +10,8 @@ print(array1)
 #making any array into 1D array
 array2=array1.flatten()
 print(array2)
+
+#transposing the array
+#columns into rorw and rows into columns
+array3=array1.T
+print(array3)
