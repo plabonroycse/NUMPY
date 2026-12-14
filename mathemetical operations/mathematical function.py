@@ -1,5 +1,5 @@
 import numpy as np
-
+array=np.arange(1,21).reshape(2,2,5)
 array1 = np.array([1, 2, 3.1, 4, 5])
 array2 = np.array([2, 3.9, 4, 5.5, 6.4])
 
@@ -44,3 +44,10 @@ print(trunc)
 #Power & Root Functions
 power=np.power(array1, array2)
 print(power)
+
+#using the axis
+print(np.sum(array, axis=0))
+print()
+print(np.sum(array, axis=1))
+print()
+print(np.sum(array, axis=2))
